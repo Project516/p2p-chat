@@ -7,7 +7,6 @@ import (
 	"p2p-chat/internal/version"
 )
 
-// main function
 func main() {
 
 	args := os.Args
